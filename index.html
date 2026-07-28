@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fernando Romão dos Reis Santos | Advocacia Estratégica</title>
+  <meta name="description" content="Advocacia estratégica com atuação em licitações, contratos públicos, Direito Administrativo, contencioso e gestão de riscos.">
+  <style>
+    :root {
+      --navy: #0b1730;
+      --navy-soft: #142542;
+      --ink: #182236;
+      --steel: #5d6b7c;
+      --ivory: #f5f0e6;
+      --paper: #fbfaf6;
+      --gold: #b58a3a;
+      --line: #d8d2c7;
+      --white: #fff;
+      --max: 1180px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    .shell { width: min(var(--max), calc(100% - 48px)); margin-inline: auto; }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 1px solid rgba(11, 23, 48, .12);
+      background: rgba(251, 250, 246, .95);
+      backdrop-filter: blur(12px);
+    }
+    .header-inner {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .mark {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--gold);
+      border-radius: 50%;
+      font: 700 1rem Georgia, serif;
+    }
+    .brand strong, .brand small { display: block; line-height: 1.2; }
+    .brand strong { font-family: Georgia, serif; }
+    .brand small {
+      color: var(--steel);
+      font-size: .7rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    nav { display: flex; gap: 24px; font-size: .88rem; font-weight: 650; }
+    nav a:hover { color: var(--gold); }
+    .hero {
+      padding: 108px 0 96px;
+      background:
+        linear-gradient(90deg, rgba(181, 138, 58, .06) 1px, transparent 1px) 0 0 / 72px 72px,
+        var(--paper);
+      overflow: hidden;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(280px, .55fr);
+      gap: 92px;
+      align-items: end;
+    }
+    .eyebrow {
+      margin: 0 0 18px;
+      color: var(--gold);
+      font-size: .73rem;
+      font-weight: 800;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    h1, h2, h3, blockquote { font-family: Georgia, "Times New Roman", serif; }
+    h1 {
+      max-width: 900px;
+      margin: 0;
+      color: var(--navy);
+      font-size: clamp(3.2rem, 6.1vw, 6.2rem);
+      font-weight: 500;
+      line-height: 1.04;
+      letter-spacing: -.052em;
+    }
+    .hero-copy {
+      max-width: 750px;
+      margin: 28px 0 0;
+      color: var(--steel);
+      font-size: 1.15rem;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+    .button {
+      min-height: 48px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 20px;
+      border: 1px solid var(--navy);
+      font-weight: 700;
+    }
+    .primary { background: var(--navy); color: var(--white); }
+    .secondary { background: transparent; color: var(--navy); }
+    .statement { border-top: 2px solid var(--gold); padding-top: 25px; }
+    .statement span { color: var(--gold); font-size: .76rem; font-weight: 800; }
+    .statement p { font: 1.46rem/1.4 Georgia, serif; }
+    .statement small { color: var(--steel); }
+    .trust { border-block: 1px solid var(--line); background: var(--ivory); }
+    .trust-grid {
+      min-height: 80px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      align-items: center;
+    }
+    .trust-grid span {
+      border-right: 1px solid var(--line);
+      color: var(--navy);
+      font: 1.02rem Georgia, serif;
+      text-align: center;
+    }
+    .trust-grid span:last-child { border-right: 0; }
+    section.content { padding-block: 94px; }
+    .intro {
+      display: grid;
+      grid-template-columns: .8fr 1fr;
+      gap: 24px 70px;
+      margin-bottom: 58px;
+    }
+    .intro .eyebrow { grid-column: 1 / -1; margin-bottom: 0; }
+    h2 {
+      margin: 0;
+      color: var(--navy);
+      font-size: clamp(2.35rem, 4.5vw, 4.5rem);
+      font-weight: 500;
+      line-height: 1.08;
+      letter-spacing: -.035em;
+    }
+    .intro > p:last-child { margin: 0; color: var(--steel); font-size: 1.07rem; }
+    .areas {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-block: 1px solid var(--line);
+    }
+    .area { padding: 30px 27px 34px; border-right: 1px solid var(--line); }
+    .area:last-child { border-right: 0; }
+    .area > span { color: var(--gold); font-size: .75rem; font-weight: 800; }
+    .area h3 { margin: 35px 0 14px; font-size: 1.5rem; line-height: 1.15; }
+    .area p { margin: 0; color: var(--steel); font-size: .93rem; }
+    .dark { padding-block: 96px; background: var(--navy); color: var(--ivory); }
+    .dark-grid {
+      display: grid;
+      grid-template-columns: .75fr 1.25fr;
+      gap: 100px;
+    }
+    .dark h2 { color: var(--ivory); }
+    .method { list-style: none; margin: 0; padding: 0; }
+    .method li {
+      display: grid;
+      grid-template-columns: 48px 1fr;
+      gap: 22px;
+      padding: 24px 0;
+      border-bottom: 1px solid rgba(245, 240, 230, .18);
+    }
+    .method li:first-child { padding-top: 0; }
+    .method span { color: #d8b56c; font-size: .75rem; font-weight: 800; }
+    .method h3 { margin: 0 0 6px; font-size: 1.5rem; }
+    .method p { margin: 0; color: #c8d0dc; }
+    .profile {
+      display: grid;
+      grid-template-columns: 1fr .82fr;
+      gap: 100px;
+      align-items: start;
+    }
+    .profile-copy { padding-top: 42px; color: var(--steel); font-size: 1.07rem; }
+    .innovation { background: var(--navy-soft); }
+    .innovation .profile-copy {
+      padding: 0 0 0 44px;
+      border-left: 1px solid rgba(245, 240, 230, .2);
+      color: #d7dce6;
+    }
+    .articles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .article {
+      min-height: 330px;
+      display: flex;
+      flex-direction: column;
+      padding: 29px;
+      border: 1px solid var(--line);
+      background: var(--white);
+    }
+    .article small {
+      color: var(--gold);
+      font-size: .72rem;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .article h3 { margin: 35px 0 16px; font-size: 1.7rem; line-height: 1.18; }
+    .article p { margin: 0; color: var(--steel); }
+    .article time { margin-top: auto; padding-top: 28px; color: var(--steel); font-size: .8rem; }
+    .contact {
+      padding-block: 76px;
+      background: var(--navy-soft);
+      color: var(--ivory);
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: .45fr 1fr auto;
+      gap: 46px;
+      align-items: center;
+    }
+    .contact h2 { color: var(--ivory); font-size: clamp(2rem, 3.6vw, 3.7rem); }
+    .contact-links { display: flex; flex-direction: column; gap: 10px; align-items: stretch; }
+    .contact-links .button { min-width: 245px; }
+    .light-button { border-color: var(--ivory); color: var(--ivory); }
+    footer { padding-block: 48px; background: #071021; color: #c5cedb; }
+    .footer-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 60px; }
+    footer strong { color: var(--ivory); font-family: Georgia, serif; }
+    footer p { margin: 8px 0 0; font-size: .84rem; }
+    @media (max-width: 900px) {
+      .hero-grid, .dark-grid, .profile, .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+      .areas, .articles { grid-template-columns: repeat(2, 1fr); }
+      .area:nth-child(2) { border-right: 0; }
+      .area:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+      .innovation .profile-copy { border-left: 0; border-top: 1px solid rgba(245,240,230,.2); padding: 34px 0 0; }
+    }
+    @media (max-width: 650px) {
+      .shell { width: min(100% - 30px, var(--max)); }
+      .header-inner { align-items: flex-start; flex-direction: column; gap: 10px; padding-block: 13px; }
+      nav { width: 100%; justify-content: space-between; gap: 8px; font-size: .75rem; }
+      .hero { padding-block: 66px; }
+      h1 { font-size: clamp(2.7rem, 14vw, 4.5rem); }
+      .trust-grid, .areas, .articles, .intro, .footer-grid { grid-template-columns: 1fr; }
+      .trust-grid { padding-block: 10px; }
+      .trust-grid span { padding: 8px; border: 0; }
+      .intro .eyebrow { grid-column: auto; }
+      .area { border-right: 0; border-bottom: 1px solid var(--line); }
+      .area:last-child { border-bottom: 0; }
+      section.content, .dark { padding-block: 68px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="shell header-inner">
+      <a class="brand" href="#inicio">
+        <span class="mark">FR</span>
+        <span><strong>Fernando Romão dos Reis Santos</strong><small>Advocacia estratégica</small></span>
+      </a>
+      <nav aria-label="Navegação">
+        <a href="#advogado">O advogado</a>
+        <a href="#atuacao">Atuação</a>
+        <a href="#conteudo">Conteúdo</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="shell hero-grid">
+        <div>
+          <p class="eyebrow">Advocacia estratégica · Direito público</p>
+          <h1>Estratégia jurídica para decisões em licitações e contratos públicos.</h1>
+          <p class="hero-copy">Atuação em Direito Administrativo, certames públicos, recursos, impugnações, gestão de riscos e contencioso estratégico.</p>
+          <div class="actions">
+            <a class="button primary" href="#atuacao">Conheça a atuação</a>
+            <a class="button secondary" href="#conteudo">Leia as análises</a>
+          </div>
+        </div>
+        <aside class="statement">
+          <span>Fernando Romão dos Reis Santos</span>
+          <p>Advocacia que reúne técnica jurídica, compreensão do negócio e leitura estratégica do ambiente administrativo.</p>
+          <small>Advogado · OAB/SP 539.531</small>
+        </aside>
+      </div>
+    </section>
+
+    <section class="trust">
+      <div class="shell trust-grid">
+        <span>Rigor técnico</span>
+        <span>Visão empresarial</span>
+        <span>Gestão de riscos</span>
+        <span>Comunicação clara</span>
+      </div>
+    </section>
+
+    <section class="content shell" id="atuacao">
+      <div class="intro">
+        <p class="eyebrow">Áreas de atuação</p>
+        <h2>Direito público aplicado à realidade empresarial.</h2>
+        <p>A atuação parte da compreensão do certame, do contrato e de seus impactos operacionais. Cada questão é organizada a partir dos fatos, das provas, das alternativas jurídicas e dos riscos envolvidos.</p>
+      </div>
+      <div class="areas">
+        <article class="area"><span>01</span><h3>Licitações públicas</h3><p>Análise de editais, pedidos de esclarecimento, impugnações, recursos, contrarrazões e estratégia de participação.</p></article>
+        <article class="area"><span>02</span><h3>Contratos públicos</h3><p>Análise de obrigações, execução contratual, sanções, reequilíbrio, registros e prevenção de conflitos.</p></article>
+        <article class="area"><span>03</span><h3>Controle e contencioso</h3><p>Atuação perante a Administração, tribunais de contas e Poder Judiciário em questões de Direito Administrativo.</p></article>
+        <article class="area"><span>04</span><h3>Riscos e estratégia</h3><p>Organização de cenários, evidências e impactos para apoiar decisões jurídicas e empresariais.</p></article>
+      </div>
+    </section>
+
+    <section class="dark">
+      <div class="shell dark-grid">
+        <div><p class="eyebrow">Forma de trabalho</p><h2>Da complexidade à decisão.</h2></div>
+        <ol class="method">
+          <li><span>01</span><div><h3>Compreender</h3><p>Contexto, objetivo empresarial, documentos e urgência.</p></div></li>
+          <li><span>02</span><div><h3>Estruturar</h3><p>Fatos, provas, normas, precedentes, alternativas e riscos.</p></div></li>
+          <li><span>03</span><div><h3>Orientar</h3><p>Estratégia fundamentada, comunicação clara e próximos passos.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="content shell profile" id="advogado">
+      <div><p class="eyebrow">O advogado</p><h2>Experiência jurídica conectada à prática das contratações públicas.</h2></div>
+      <div class="profile-copy">
+        <p>Fernando Romão dos Reis Santos é advogado inscrito na OAB/SP 539.531, com atuação em licitações, contratos públicos, Direito Administrativo e contencioso estratégico.</p>
+        <p>Sua experiência anterior em rotinas de licitações, contratos, qualidade e relacionamento com grandes contas contribui para uma análise que considera os efeitos jurídicos, econômicos, operacionais e estratégicos da decisão.</p>
+        <p>É membro efetivo da Comissão da Jovem Advocacia da OAB Campinas no triênio 2025–2027.</p>
+      </div>
+    </section>
+
+    <section class="dark innovation">
+      <div class="shell profile">
+        <div><p class="eyebrow">Inovação responsável</p><h2>Inteligência artificial com método, revisão e responsabilidade.</h2></div>
+        <div class="profile-copy">
+          <p>Pesquisa, produção de conteúdo e palestras sobre o uso responsável de IA na rotina jurídica, com atenção a fontes verificáveis, confidencialidade, governança e revisão humana.</p>
+          <p>A tecnologia apoia a organização e a análise. A validação dos fatos, a definição da estratégia e a responsabilidade permanecem humanas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="content shell" id="conteudo">
+      <div class="intro">
+        <p class="eyebrow">Conteúdo jurídico</p>
+        <h2>Análises para decisões mais fundamentadas.</h2>
+        <p>Conteúdo técnico e informativo sobre licitações, contratos públicos, Direito Administrativo, gestão de riscos e inovação responsável.</p>
+      </div>
+      <div class="articles">
+        <article class="article"><small>IA aplicada ao Direito</small><h3>IA na rotina jurídica: método antes da automação</h3><p>Por que inventário, fontes, pontos de controle e revisão importam mais do que um prompt perfeito.</p><time>28 jul. 2026</time></article>
+        <article class="article"><small>Licitações e contratos</small><h3>Lei nº 14.133: risco jurídico começa antes do contrato</h3><p>Uma leitura preventiva conecta edital, obrigações, evidências e capacidade real de execução.</p><time>21 jul. 2026</time></article>
+        <article class="article"><small>Direito Administrativo</small><h3>Recurso administrativo: tese sem evidência é só hipótese</h3><p>Como cronologia, matriz fato-prova e pedido coerente tornam a análise mais verificável.</p><time>14 jul. 2026</time></article>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="shell contact-grid">
+        <p class="eyebrow">Contato profissional</p>
+        <h2>Questões complexas exigem contexto antes da resposta.</h2>
+        <div class="contact-links">
+          <a class="button light-button" href="mailto:santos.fernando@adv.oabsp.org.br">Enviar e-mail</a>
+          <a class="button light-button" href="https://wa.me/5519991976891?text=Ol%C3%A1%2C%20Fernando.%20Encontrei%20seu%20contato%20pelo%20site." target="_blank" rel="noreferrer">Conversar pelo WhatsApp</a>
+          <a class="button light-button" href="https://www.linkedin.com/in/advfernandorreis" target="_blank" rel="noreferrer">Acessar LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-grid">
+      <div><strong>Fernando Romão dos Reis Santos</strong><p>Advocacia Estratégica · OAB/SP 539.531</p><p><a href="mailto:santos.fernando@adv.oabsp.org.br">santos.fernando@adv.oabsp.org.br</a> · <a href="https://wa.me/5519991976891" target="_blank" rel="noreferrer">(19) 99197-6891</a></p></div>
+      <div><p>Conteúdo exclusivamente informativo. As informações deste site não substituem a análise jurídica individualizada das circunstâncias concretas.</p></div>
+    </div>
+  </footer>
+</body>
+</html>
